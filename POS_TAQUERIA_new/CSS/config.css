@@ -1,0 +1,74 @@
+body{
+    display: flex;
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #1E1E1E;
+    gap: 1rem;
+}
+
+.menu-opciones{
+    background-color: #2C2C2C;
+    width: 12vh;
+    height: 100vh;
+    padding: .8rem;
+    align-items: center;
+}
+
+.menu-opciones h2{
+    color: #B0B0B0;
+    font-size: 2rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.menu-opciones button{
+    display: flex;
+    flex-direction: column;
+    padding: 1.5em;
+    border-radius: .5rem;
+    width: 100%;
+    cursor: pointer;
+    gap: .5rem;
+}
+
+.menu-opciones button:hover{
+    background-color: #424242;
+    color: #fff;
+}
+
+.menu-opciones button i{
+    font-size: 2rem;
+}
+
+.contenedor-config{
+    width: 30rem;
+    height: 30rem;
+    margin: 0 auto;
+    margin-top: 10%;
+    background-color: #2C2C2C;
+    border-radius: 1rem;
+    display: flex;
+    padding: 1rem;
+    flex-direction: column;
+}
+
+.foto-perfil{
+    font-size: 7rem;
+    text-align: center;
+    color: #fff;
+}
+
+.info-usuario{
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: .4rem;
+    color: #fff;
+}
+
+.info-usuario input{
+    background-color: #fff;
+    padding: .8rem;
+    border-radius: 1rem;
+}
